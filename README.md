@@ -1,4 +1,5 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/g7vj6YXc)
+
 # AI.SPIRE Pre-Work — Phase 3: Engineering Practices
 
 **GitHub Classroom Phase 3 repo.** Days 6–9.
@@ -9,12 +10,12 @@ Phase 3 covers PR hygiene, pytest, SQL, and Docker — the engineering practices
 
 ## Phase overview
 
-| Day | PR | Topic |
-|-----|----|-------|
-| 6 | PR 5 | PR Hygiene: Template + Self-Review Checklist |
-| 7 | PR 6 | First Tests: Make 5 Failing Tests Pass |
-| 8 | PR 7 | SQLite Queries |
-| 9 | PR 8 | Docker + Postgres Container Validation |
+| Day | PR   | Topic                                        |
+| --- | ---- | -------------------------------------------- |
+| 6   | PR 5 | PR Hygiene: Template + Self-Review Checklist |
+| 7   | PR 6 | First Tests: Make 5 Failing Tests Pass       |
+| 8   | PR 7 | SQLite Queries                               |
+| 9   | PR 8 | Docker + Postgres Container Validation       |
 
 ---
 
@@ -28,3 +29,18 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+
+## How to run
+
+1. Create and activate the virtual environment:
+
+   Windows (Git Bash): 1. python -m venv .venv 2. source .venv/Scripts/activate
+
+   Mac/Linux: 1. python3 -m venv .venv 2. source .venv/bin/activate
+
+2. Install dependencies:
+
+3. Run the application: python src/app.py
+
+4. Run tests  : 
+    Successful execution should run without errors and display expected output in the terminal.
