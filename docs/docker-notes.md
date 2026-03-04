@@ -31,7 +31,7 @@ Version: 0.19.0
 GitCommit: de40ad0
 
 ## Hello World Test :
-
+command : docker run hello-world
 Hello from Docker!
 This message shows that your installation appears to be working correctly.
 
